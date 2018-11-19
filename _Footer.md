@@ -1,1 +1,0 @@
-Denver Cisco Connect - Dec 5 2019 - Colorado Convention Center
